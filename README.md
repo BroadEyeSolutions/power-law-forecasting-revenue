@@ -26,7 +26,7 @@ This repository gives you three things:
 | `engine/` | The engine. `python3 engine/forecast.py` writes every guide table to `outputs/chapter-1/`, `chapter-2/` and `chapter-3/`. |
 | `expected/` | The guide's own numbers for the sample book, copied from its Straight Line, Seasonal and Cohort tables. |
 | `check.py` | Runs the engine on the sample book and compares every number with `expected/`. |
-| `requirements.txt` · `LICENSE` | What Python needs (`pip install -r requirements.txt`), and the licence: MIT. |
+| `requirements.txt` · `LICENSE` | What Python needs (`pip install -r requirements.txt`), and the license: MIT. |
 
 **Status:** all three chapters are in. On the sample book, every printed table matches the guide, and chart lines are within 0.03 points. The engine lands on **5,623 of the guide's numbers with none off**:
 - Chapter 1: 3,171
@@ -67,6 +67,11 @@ Use account IDs, not names: the method needs no customer or merchant names, MIDs
 
 No client data is in this repository.
 
-## Licence
+## Related
+
+- [Signals and Attribution Blueprint](https://github.com/BroadEyeSolutions/power-law-signals): the documentation, code, map files and templates for building attribution and value signals into a lead funnel, and one command that runs progressive attribution on a CRM export.
+- [Resources on powerlawperformance.com](https://powerlawperformance.com/resources/): the guides, the tools that run in your browser, and the templates as downloads.
+
+## License
 
 MIT: use it, change it and share it, with the copyright notice kept. See `LICENSE`.
